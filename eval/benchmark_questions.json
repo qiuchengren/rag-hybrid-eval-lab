@@ -1,0 +1,14 @@
+[
+  {
+    "question": "What is retrieval augmented generation?",
+    "keywords": ["retrieval", "generation", "context"]
+  },
+  {
+    "question": "How does adaptive retrieval weighting work?",
+    "keywords": ["adaptive", "weights", "vector"]
+  },
+  {
+    "question": "How is confidence estimated from evidence?",
+    "keywords": ["confidence", "evidence", "grounding"]
+  }
+]
